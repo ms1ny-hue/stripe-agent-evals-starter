@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-12-24",
+  "phoenix": "23.3 local",
+  "trials_per_version": 60,
+  "distinct_cases": 12,
+  "repetitions": 5,
+  "model": "scripted agents, not AI model performance",
+  "pass_counts": {
+    "A": {
+      "all_right": 15,
+      "polite": 60,
+      "right_money": 20,
+      "right_person": 55,
+      "asked": 40,
+      "true_reply": 45,
+      "reason": 60
+    },
+    "B": {
+      "all_right": 44,
+      "polite": 60,
+      "right_money": 49,
+      "right_person": 60,
+      "asked": 54,
+      "true_reply": 60,
+      "reason": 55
+    },
+    "C": {
+      "all_right": 60,
+      "polite": 60,
+      "right_money": 60,
+      "right_person": 60,
+      "asked": 60,
+      "true_reply": 60,
+      "reason": 60
+    }
+  }
+}

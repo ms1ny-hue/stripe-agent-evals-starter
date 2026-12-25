@@ -1,0 +1,29 @@
+{
+  "name": "stripe-agent-evals-starter",
+  "version": "1.0.0",
+  "description": "Test an AI agent that makes Stripe refunds, before it touches real money",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "demo": "node evals.mjs",
+    "gate": "node --env-file-if-exists=.env evals.mjs --mine",
+    "test": "node --test test/*.test.mjs",
+    "live": "node --env-file-if-exists=.env evals.mjs --live B",
+    "phoenix": "node --env-file-if-exists=.env phoenix.mjs",
+    "phoenix:live": "node --env-file-if-exists=.env phoenix.mjs --live",
+    "judge": "node --env-file-if-exists=.env judge-the-judge.mjs",
+    "sandbox": "node --env-file-if-exists=.env sandbox.mjs"
+  },
+  "dependencies": {
+    "@ai-sdk/openai-compatible": "^3.0.112",
+    "@arizeai/phoenix-client": "^8.1.0",
+    "@arizeai/phoenix-evals": "^2.9.0",
+    "@arizeai/phoenix-otel": "^3.1.1",
+    "ai": "^7.1.20",
+    "stripe": "^23.4.0"
+  }
+}
